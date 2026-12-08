@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PhotoFix" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#E0A458</item>
+        <item name="android:windowBackground">#0F0F10</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
