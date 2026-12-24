@@ -1,0 +1,451 @@
+  0|1980s VHS Synthwave|80年代 VHS 合成波
+  1|Adox Color Implosion|爱多 色彩坍缩
+  2|Adox Silvermax 21|爱多 Silvermax 21
+  3|Agfa APX 100|爱克发 APX 100
+  4|Agfa APX 25|爱克发 APX 25
+  5|Agfa APX 400|爱克发 APX 400
+  6|Agfa Optima 100|爱克发 Optima 100
+  7|Agfa Optima 200|爱克发 Optima 200
+  8|Agfa Scala 200|爱克发 Scala 200
+  9|Agfa Ultra 100|爱克发 Ultra 100
+ 10|Agfa Vista 100|爱克发 Vista 100
+ 11|Agfa Vista 200|爱克发 Vista 200
+ 12|Agfa Vista 400|爱克发 Vista 400
+ 13|AgfaChrome RS 100|爱克发 RS 100
+ 14|Albumen Print|蛋白印相
+ 15|Alec Soth|亚历克·索思
+ 16|Alex Webb|亚历克斯·韦布
+ 17|Ansel Adams Zone System|安塞尔·亚当斯 区域曝光系统
+ 18|Arctic-Cinematic|极地电影感
+ 19|Astro NR|星空降噪
+ 20|Autochrome|奥托克罗姆早期彩色
+ 21|Autumn-Gold|秋日金黄
+ 22|BW Infrared|黑白红外
+ 23|Bali Tropical|巴厘岛热带
+ 24|Bangkok Street|曼谷街头
+ 25|Beach Bright|海滩明亮
+ 26|Beige-Cream|米色奶油
+ 27|Bergger Pancro 400|贝格尔 Pancro 400
+ 28|Bleach Bypass Video|漂白旁路 视频版
+ 29|Bleach Bypass|漂白旁路
+ 30|Brazilian Amazon|巴西亚马逊
+ 31|Bright & Airy Wedding|明亮通透婚纱
+ 32|Bright Neutral Interior|明亮中性室内
+ 33|Bright Selfie|明亮自拍
+ 34|Bromoil|溴油印相
+ 35|Byron Bay Surf|拜伦湾冲浪
+ 36|C-Print|C-Print 彩色冲印
+ 37|CCCP Nostalgia|苏联怀旧
+ 38|Calotype|卡罗版
+ 39|Canon Color Science|佳能色彩科学
+ 40|Cape Town Coast|开普敦海岸
+ 41|Ceremony|典礼
+ 42|Cherry Blossom|樱花
+ 43|Chinese New Year|春节
+ 44|Christmas Snowy Bright|圣诞雪景明亮
+ 45|Christmas Warm Fireside|圣诞暖炉
+ 46|Cindy Sherman|辛迪·舍曼
+ 47|CineStill 400D|CineStill 400D
+ 48|CineStill-50D|CineStill 50D
+ 49|Cinematic Beach Teal & Orange|电影感海滩 青橙
+ 50|Cinematic Dream - Tuned|电影感梦境 - 精调
+ 51|Cinematic Dream Look Video|电影感梦境 视频版
+ 52|Cinematic Dream Look|电影感梦境
+ 53|Cinematic Teal and Orange|电影感青橙
+ 54|Cinestill 800T Video|CineStill 800T 视频版
+ 55|Cinestill 800T|CineStill 800T
+ 56|Civil War Era|内战时期
+ 57|Clarendon|Clarendon
+ 58|Classic Cuban Negative|经典古巴负片
+ 59|Classic Timeless Wedding|经典永恒婚纱
+ 60|Classic-Portrait-Glow|经典人像柔光
+ 61|Clean Baby Portrait|洁净婴儿人像
+ 62|Clean Bright Food|洁净明亮美食
+ 63|Coffee Shop Warm|咖啡馆暖调
+ 64|Color Decisive Moment|彩色决定性瞬间
+ 65|Color Recovery|色彩复原
+ 66|Cool Modern Interior|冷调现代室内
+ 67|Copper Tone|铜色调
+ 68|Court Action Indoor|法庭室内
+ 69|Cozy Reading|温馨阅读
+ 70|Cozy-Espresso|温馨意式浓缩
+ 71|Cross Process C41→E6|交叉冲洗 C41→E6
+ 72|Cross Process E6→C41|交叉冲洗 E6→C41
+ 73|Cross-Processed Velvia Video|交叉冲洗 Velvia 视频版
+ 74|Cross-Processed Velvia|交叉冲洗 Velvia
+ 75|Cross-Processed|交叉冲洗
+ 76|Cyanotype Classic|蓝晒经典
+ 77|Cyanotype Tea-Toned|蓝晒茶调
+ 78|Cyberpunk Neon City|赛博朋克霓虹城市
+ 79|Cyberpunk Neon Video|赛博朋克霓虹 视频版
+ 80|Daguerreotype|银版摄影
+ 81|Dark Moody Culinary|暗调情绪美食
+ 82|David LaChapelle|大卫·拉沙佩勒
+ 83|Deep-Forest-Green|深林绿
+ 84|Deep-Moody-Shadow|深暗阴影
+ 85|Dehaze Correct|去雾校正
+ 86|Desert Luxury|沙漠奢华
+ 87|Detail Pop|细节突出
+ 88|Diana F+|Diana F+
+ 89|Diner Americana|美式餐馆
+ 90|Disco Warm|迪斯科暖调
+ 91|Disposable Camera Flash|一次性相机闪光
+ 92|Diwali Festive|排灯节喜庆
+ 93|Dramatic Monochrome|戏剧黑白
+ 94|Dreamy Maternity|梦幻孕照
+ 95|Dubai Modern|迪拜现代
+ 96|Dust Bowl Documentary|黑风暴纪实
+ 97|Earth Tones|大地色系
+ 98|Edwardian Pictorialist|爱德华时代画意
+ 99|Ektachrome 100G|Ektachrome 100G
+100|Ektar 100 Video|Ektar 100 视频版
+101|Elite Chrome 200|Elite Chrome 200
+102|English Garden|英式花园
+103|Epic Landscape|史诗风光
+104|Eterna-Summer|Eterna 夏日
+105|Exposure +0.30|曝光 +0.30
+106|Exposure +0.70|曝光 +0.70
+107|Exposure +1.00|曝光 +1.00
+108|Exposure +1.50|曝光 +1.50
+109|Exposure +2.00|曝光 +2.00
+110|Exposure -0.30|曝光 -0.30
+111|Exposure -0.70|曝光 -0.70
+112|Exposure -1.00|曝光 -1.00
+113|Eye Enhance|眼神增强
+114|Faded Summer Expired|褪色夏日过期卷
+115|Fan Ho|何藩
+116|Faux Infrared|仿红外
+117|Ferrania Solaris FG 400|费拉尼亚 Solaris FG 400
+118|Film Soup|汤洗胶片
+119|Filmic Casual|胶片感随性
+120|Fjord Moody|峡湾情绪
+121|Flash + Neon|闪光 + 霓虹
+122|Foma Fomapan 100|福马 Fomapan 100
+123|Foma Fomapan 200|福马 Fomapan 200
+124|Foma Fomapan 400|福马 Fomapan 400
+125|Food Flatlay|美食俯拍
+126|Fresh Pastel|清新粉彩
+127|Fuji 100 Industrial|富士 100 工业
+128|Fuji Astia 100F|富士 Astia 100F
+129|Fuji Fortia SP 50|富士 Fortia SP 50
+130|Fuji NPS 160 Pulled|富士 NPS 160 减感
+131|Fuji Natura 1600|富士 Natura 1600
+132|Fuji Neopan 1600|富士 Neopan 1600
+133|Fuji Neopan 400|富士 Neopan 400
+134|Fuji Pro 160C|富士 Pro 160C
+135|Fuji Pro 160NS|富士 Pro 160NS
+136|Fuji Pro 800Z|富士 Pro 800Z
+137|Fuji Provia 100F|富士 Provia 100F
+138|Fuji Provia 400F|富士 Provia 400F
+139|Fuji Provia 400X|富士 Provia 400X
+140|Fuji Reala 100|富士 Reala 100
+141|Fuji Sensia 100|富士 Sensia 100
+142|Fuji Soft Ember (Classic Neg)|富士 柔和余烬（Classic Neg）
+143|Fuji Superia 100|富士 Superia 100
+144|Fuji Superia 1600|富士 Superia 1600
+145|Fuji Superia 200|富士 Superia 200
+146|Fuji Superia 800|富士 Superia 800
+147|Fuji Superia HG 1600|富士 Superia HG 1600
+148|Fuji Superia X-TRA 400 +1|富士 Superia X-TRA 400 +1
+149|Fuji Superia X-TRA 400|富士 Superia X-TRA 400
+150|Fuji Velvia 100|富士 Velvia 100
+151|Fuji Velvia 50|富士 Velvia 50
+152|Fujicolor C200|富士 C200
+153|Fujicolor NPH|富士 NPH
+154|Fujicolor Superia Premium 400|富士 Superia Premium 400
+155|Fujifilm Acros|富士 Acros
+156|Fujifilm Classic Chrome|富士 Classic Chrome
+157|Fujifilm Classic Negative|富士 Classic Negative
+158|Fujifilm Pro 400H|富士 Pro 400H
+159|Fujifilm-Eterna-Bleach-Bypass|富士 Eterna 漂白旁路
+160|Fujifilm-Eterna|富士 Eterna
+161|Fujifilm-Nostalgic-Negative|富士 Nostalgic Negative
+162|Full Reset|完全重置
+163|Gatsby Art Deco|盖茨比装饰艺术
+164|Getting Ready|准备中
+165|Gingham|格纹
+166|Gold 200 Video|Gold 200 视频版
+167|Gold Tone|金色调
+168|Golden Foliage|金色枝叶
+169|Golden Grid Architecture|金色网格建筑
+170|Golden Hour Endless|无尽黄金时刻
+171|Golden Hour Selfie|黄金时刻自拍
+172|Golden-Glow|金色柔光
+173|Graduation|毕业照
+174|Grain - Fine|颗粒 - 细
+175|Grain - Heavy|颗粒 - 粗
+176|Grain - Medium|颗粒 - 中
+177|Grain - Pushed|颗粒 - 强化
+178|Grass Natural Exterior|自然草地外景
+179|Greek Islands White+Blue|希腊群岛白+蓝
+180|Gregory Crewdson|格雷戈里·克鲁德森
+181|Grunge|垃圾摇滚
+182|Gum Bichromate|树胶重铬酸盐
+183|Halloween Orange-Purple|万圣节橙紫
+184|Halloween Spooky Dark|万圣节诡暗
+185|Harvest Warm|丰收暖调
+186|Haze Removal|去雾
+187|Heavy NR|强降噪
+188|Henri Cartier-Bresson|亨利·卡蒂埃-布列松
+189|High Contrast Editorial|高对比时尚大片
+190|High Energy Contrast|高能对比
+191|High ISO NR|高感降噪
+192|High-Key Candy Architecture|高调糖果建筑
+193|Hip Hop Golden Era|嘻哈黄金时代
+194|Holga|Holga
+195|Holi Vibrant|洒红节鲜艳
+196|Hollywood Glamour|好莱坞魅力
+197|Ilford Delta 100|伊尔福 Delta 100
+198|Ilford Delta 3200 +2|伊尔福 Delta 3200 +2
+199|Ilford Delta 3200 Microphen|伊尔福 Delta 3200 Microphen
+200|Ilford Delta 3200|伊尔福 Delta 3200
+201|Ilford Delta 400|伊尔福 Delta 400
+202|Ilford FP4 Plus 125|伊尔福 FP4 Plus 125
+203|Ilford HP5 Plus +1|伊尔福 HP5 Plus +1
+204|Ilford HP5 Plus +2|伊尔福 HP5 Plus +2
+205|Ilford HP5 Plus -1|伊尔福 HP5 Plus -1
+206|Ilford HP5 Plus DD-X|伊尔福 HP5 Plus DD-X
+207|Ilford HP5 Plus Expired|伊尔福 HP5 Plus 过期卷
+208|Ilford HP5 Plus Stand Dev|伊尔福 HP5 Plus 静置显影
+209|Ilford HP5 Plus|伊尔福 HP5 Plus
+210|Ilford MG Warmtone|伊尔福 MG 暖调
+211|Ilford Ortho Plus 80|伊尔福 Ortho Plus 80
+212|Ilford Pan F Plus 50|伊尔福 Pan F Plus 50
+213|Ilford SFX 200|伊尔福 SFX 200
+214|Ilford XP2 Super|伊尔福 XP2 Super
+215|Indie Sleaze|独立邋遢风
+216|Italian Riviera|意大利里维埃拉
+217|Joel Meyerowitz|乔尔·迈耶罗维茨
+218|Juno|Juno
+219|K-Drama Cinematic|韩剧电影感
+220|K-Pop Vibrant|韩流鲜艳
+221|Kentmere Pan 400|肯特米尔 Pan 400
+222|Kodachrome 200|柯达克罗姆 200
+223|Kodachrome 25|柯达克罗姆 25
+224|Kodachrome 64 Video|柯达克罗姆 64 视频版
+225|Kodachrome 64|柯达克罗姆 64
+226|Kodachrome Mid-Century|柯达克罗姆 世纪中叶
+227|Kodachrome-Blue|柯达克罗姆 蓝
+228|Kodacolor VR 200|柯达彩色 VR 200
+229|Kodak Aerochrome Video|柯达 Aerochrome 视频版
+230|Kodak Aerochrome|柯达 Aerochrome
+231|Kodak ColorPlus 200|柯达 ColorPlus 200
+232|Kodak Ektachrome 100VS|柯达 Ektachrome 100VS
+233|Kodak Ektachrome 200|柯达 Ektachrome 200
+234|Kodak Ektachrome 400X|柯达 Ektachrome 400X
+235|Kodak Ektachrome 64|柯达 Ektachrome 64
+236|Kodak Ektachrome E100|柯达 Ektachrome E100
+237|Kodak Ektar 100 +1|柯达 Ektar 100 +1
+238|Kodak Ektar 100|柯达 Ektar 100
+239|Kodak Elite Chrome 400|柯达 Elite Chrome 400
+240|Kodak Farbwelt 200 Expired|柯达 Farbwelt 200 过期卷
+241|Kodak Gold 200 +1|柯达 Gold 200 +1
+242|Kodak Gold 200 +2|柯达 Gold 200 +2
+243|Kodak Gold 200 Expired 10yr|柯达 Gold 200 过期10年
+244|Kodak Gold 200 Expired 30yr|柯达 Gold 200 过期30年
+245|Kodak Gold 200 Frontier|柯达 Gold 200 Frontier 扫描
+246|Kodak Gold 200 Noritsu|柯达 Gold 200 Noritsu 扫描
+247|Kodak Gold 200|柯达 Gold 200
+248|Kodak High Definition Plus 200|柯达 高清晰 Plus 200
+249|Kodak Max 800|柯达 Max 800
+250|Kodak Panatomic-X 32|柯达 Panatomic-X 32
+251|Kodak Plus-X 125|柯达 Plus-X 125
+252|Kodak Portra 160|柯达 Portra 160
+253|Kodak Portra 160NC|柯达 Portra 160NC
+254|Kodak Portra 160VC|柯达 Portra 160VC
+255|Kodak Portra 400 +1|柯达 Portra 400 +1
+256|Kodak Portra 400 +2|柯达 Portra 400 +2
+257|Kodak Portra 400 -1|柯达 Portra 400 -1
+258|Kodak Portra 400 120|柯达 Portra 400 120
+259|Kodak Portra 400 4x5|柯达 Portra 400 4x5
+260|Kodak Portra 400 Expired|柯达 Portra 400 过期卷
+261|Kodak Portra 400 Noritsu|柯达 Portra 400 Noritsu 扫描
+262|Kodak Portra 400|柯达 Portra 400
+263|Kodak Portra 400NC|柯达 Portra 400NC
+264|Kodak Portra 400UC|柯达 Portra 400UC
+265|Kodak Portra 400VC|柯达 Portra 400VC
+266|Kodak Portra 800 +1|柯达 Portra 800 +1
+267|Kodak Portra 800 -1|柯达 Portra 800 -1
+268|Kodak Portra 800|柯达 Portra 800
+269|Kodak Pro Image 100|柯达 Pro Image 100
+270|Kodak Recording Film 2475|柯达 记录胶片 2475
+271|Kodak Royal Gold 400|柯达 Royal Gold 400
+272|Kodak T-Max 100|柯达 T-Max 100
+273|Kodak T-Max 3200 +2|柯达 T-Max 3200 +2
+274|Kodak T-Max 3200|柯达 T-Max 3200
+275|Kodak T-Max 400|柯达 T-Max 400
+276|Kodak Technical Pan|柯达 技术全色片
+277|Kodak Tri-X 400 +1|柯达 Tri-X 400 +1
+278|Kodak Tri-X 400 +2|柯达 Tri-X 400 +2
+279|Kodak Tri-X 400 -1|柯达 Tri-X 400 -1
+280|Kodak Tri-X 400 120|柯达 Tri-X 400 120
+281|Kodak Tri-X 400 Expired|柯达 Tri-X 400 过期卷
+282|Kodak Tri-X 400 HC-110|柯达 Tri-X 400 HC-110
+283|Kodak Tri-X 400 Rodinal|柯达 Tri-X 400 Rodinal
+284|Kodak Tri-X 400|柯达 Tri-X 400
+285|Kodak Ultramax 400 +1|柯达 Ultramax 400 +1
+286|Kodak Ultramax 400 +2|柯达 Ultramax 400 +2
+287|Kodak Ultramax 400|柯达 Ultramax 400
+288|Kodak Verichrome Pan|柯达 Verichrome Pan
+289|Kodak Vericolor III 160|柯达 Vericolor III 160
+290|Kodak Vericolor VPS|柯达 Vericolor VPS
+291|Kodak Vision3 250D ECN-2|柯达 Vision3 250D ECN-2
+292|Kodak Vision3 250D|柯达 Vision3 250D
+293|Kodak Vision3 500T ECN-2|柯达 Vision3 500T ECN-2
+294|Kodak Vision3 500T|柯达 Vision3 500T
+295|Kodak Vision3 50D|柯达 Vision3 50D
+296|Kodak-2383-Print-Film|柯达 2383 印刷胶片
+297|Kodak-Ektachrome-320T|柯达 Ektachrome 320T
+298|Kyoto Temple|京都寺庙
+299|LOTR Epic|指环王史诗
+300|Lark|Lark
+301|Lens Correction - Disable|镜头校正 - 关闭
+302|Lens Correction - Enable|镜头校正 - 开启
+303|Lifestyle Product|生活方式产品
+304|Light NR|轻降噪
+305|Light and Airy Fine Art|明亮通透艺术照
+306|Lith Print|利兹印相
+307|Lo-Fi|Lo-Fi 低保真
+308|Lomo LC-A|Lomo LC-A
+309|Lomochrome Purple|Lomochrome Purple
+310|Lomography Color 100|洛莫 Color 100
+311|Lomography Cross-Processed|洛莫 交叉冲洗
+312|Lomography-Metropolis|洛莫 大都会
+313|London Grey Overcast|伦敦灰阴天
+314|Low Light Performance|弱光表现
+315|M645 Medium Format|M645 中画幅
+316|Marrakech Souk|马拉喀什集市
+317|Martin Parr|马丁·帕尔
+318|Matte Fade|哑光褪色
+319|McBling Heyday|千禧奢华风盛行期
+320|McCurry-Kodachrome|麦凯瑞 柯达克罗姆
+321|Medina Teal and Orange - Tuned|麦地那 青橙 - 精调
+322|Medium NR|中降噪
+323|Mexican Pueblo|墨西哥小镇
+324|Miami Vice|迈阿密风云
+325|Michael Kenna|迈克尔·肯纳
+326|Midnight-City|午夜城市
+327|Milky Way Core|银河核心
+328|Mod London|摩登伦敦
+329|Moody Cinematic Film - Creator Tuned|情绪电影胶片 - 创作者精调
+330|Moody Editorial Wedding|情绪时尚婚纱
+331|Moody Fall|情绪秋日
+332|Moody PNW Video|情绪 太平洋西北 视频版
+333|Moody PNW|情绪 太平洋西北
+334|Muted Avant-Garde|柔和前卫
+335|Nan Goldin|南·戈尔丁
+336|Nashville|纳什维尔
+337|Natural Skin|自然肤色
+338|Neon Synthwave|霓虹合成波
+339|New Wave|新浪潮
+340|Night Sky Landscape|夜空风光
+341|Nordic Minimal|北欧极简
+342|Northern Lights Pop|北极光鲜艳
+343|ORWO NC 500|ORWO NC 500
+344|Outback Red Earth|澳洲内陆红土
+345|Overhead Clean|俯拍洁净
+346|Palladium Print|钯金印相
+347|Parisian Morning|巴黎清晨
+348|Pastel Anime Aethereal Video|粉彩动漫空灵 视频版
+349|Pastel Anime Aethereal|粉彩动漫空灵
+350|Pastel Summer Bronze|粉彩夏日古铜
+351|Peter Lindbergh|彼得·林德伯格
+352|Pinhole|针孔摄影
+353|Platinum Print|铂金印相
+354|Polaroid SX-70 Video|宝丽来 SX-70 视频版
+355|Polaroid SX-70|宝丽来 SX-70
+356|Portra 400 Video|Portra 400 视频版
+357|Portugal Nostalgic (Fuji Sim)|葡萄牙怀旧（富士模拟）
+358|Post-War Optimism|战后乐观
+359|Prohibition Sepia|禁酒令棕褐
+360|Punk Rock|朋克摇滚
+361|Pushed-CineStill-800T|增感 CineStill 800T
+362|RA-4 Color Print|RA-4 彩色印相
+363|Rajasthan Golden|拉贾斯坦金黄
+364|Reception|婚宴
+365|Redscale|红卷 Redscale
+366|Reset Basic|重置基础
+367|Reset Effects + Detail|重置效果 + 细节
+368|Reset HSL|重置 HSL
+369|Reset Tone Curve|重置色调曲线
+370|Ricoh High-Contrast Monochrome|理光 高对比黑白
+371|Ricoh Superior 100 (Negative Film)|理光 Superior 100（负片）
+372|Rollei Crossbird 200|禄来 Crossbird 200
+373|Rollei Retro 400S|禄来 Retro 400S
+374|Rollei Retro 80S|禄来 Retro 80S
+375|Sahara Desert|撒哈拉沙漠
+376|Sakura Season|樱花季
+377|Salt Print|盐纸印相
+378|SantaColor Aerocolor|SantaColor Aerocolor
+379|Saul Leiter|索尔·莱特
+380|Savanna Golden|草原金黄
+381|Sebastiao Salgado|塞巴斯蒂昂·萨尔加多
+382|Selenium Tone|硒调色
+383|Sepia Tone|棕褐色调
+384|Sharpening - Creative|锐化 - 创意
+385|Sharpening - Landscape|锐化 - 风光
+386|Sharpening - Portrait|锐化 - 人像
+387|Sharpening - Print Output|锐化 - 打印输出
+388|Sharpening - Screen Output|锐化 - 屏幕输出
+389|Showroom Reflection|展厅倒影
+390|Sky Pop Exterior|天空鲜艳外景
+391|Soft Milky Newborn|柔和奶白新生儿
+392|Soft-Dreamy-Pastel|柔和梦幻粉彩
+393|Solarization|日光化
+394|South Island Fjords|南岛峡湾
+395|Spanish Costa|西班牙海岸
+396|Split Warm-Cool|冷暖分离
+397|Spring Garden|春日花园
+398|Stage Lighting|舞台灯光
+399|Stage-Lights|舞台灯光
+400|Star Trails|星轨
+401|Steve McCurry|史蒂夫·麦凯瑞
+402|Streetwear Contrast|街头服饰对比
+403|Summer Vibes|夏日氛围
+404|Summer of Love|爱之夏
+405|Super 8 Home Movie Video|Super 8 家庭影片 视频版
+406|Super 8 Home Movie|Super 8 家庭影片
+407|Teal & Orange Cinematic Video|青橙电影感 视频版
+408|Thumbnail Max Pop|缩略图最大鲜艳
+409|Tim Walker|蒂姆·沃克
+410|Todd Hido|托德·希多
+411|Tokyo Neon Night|东京霓虹夜
+412|Tri-X 400 Video|Tri-X 400 视频版
+413|Urban-Street|城市街头
+414|VHS Synthwave Video|VHS 合成波 视频版
+415|Valencia|瓦伦西亚
+416|Valentine's Romantic Pink|情人节浪漫粉
+417|Van Dyke Brown|范戴克棕
+418|Velvia 50 Video|Velvia 50 视频版
+419|Vibrant Field Action|鲜艳田野动态
+420|Vibrant-Color-Pop|鲜艳色彩
+421|Victorian Daguerreotype|维多利亚银版
+422|Vietnam Rice Terraces|越南梯田
+423|Vignette - Creative White|暗角 - 创意白
+424|Vignette - Medium|暗角 - 中
+425|Vignette - Strong|暗角 - 强
+426|Vignette - Subtle|暗角 - 淡
+427|Vintage Instant|复古即影即有
+428|Vivian Maier|薇薇安·迈尔
+429|WB Cloudy|白平衡 阴天
+430|WB Daylight|白平衡 日光
+431|WB Flash|白平衡 闪光灯
+432|WB Fluorescent|白平衡 荧光灯
+433|WB Shade|白平衡 阴影
+434|WB Tungsten|白平衡 白炽灯
+435|WKW Hong Kong Video|王家卫 香港 视频版
+436|WWII Newsreel|二战新闻片
+437|Wabi-Sabi Zen|侘寂禅意
+438|Warm Appetizing Food|温暖诱人美食
+439|Warm Home Interior|温暖家居室内
+440|Wes Anderson Pastel Video|韦斯·安德森 粉彩 视频版
+441|Wes Anderson Pastel|韦斯·安德森 粉彩
+442|Wet Plate Ambrotype|湿版安布罗式
+443|Wet Plate Tintype|湿版锡版
+444|White BG E-Commerce|白底电商
+445|William Eggleston|威廉·埃格尔斯顿
+446|Wong Kar-Wai 80s Hong Kong|王家卫 80年代香港
+447|X-Pro II|X-Pro II
+448|Y2K Digicam|千禧数码相机
+449|Y2K Flash Digicam|千禧闪光灯数码相机
+450|Zone Focus B&W|区域对焦黑白

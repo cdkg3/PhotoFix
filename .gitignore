@@ -1,0 +1,16 @@
+# Gradle / IDE
+.gradle/
+.idea/
+*.iml
+local.properties
+
+# Build outputs
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
